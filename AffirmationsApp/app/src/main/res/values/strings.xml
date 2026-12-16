@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Affirmations App</string>
+    <string name="affirmation1">I am strong.</string>
+    <string name="affirmation2">I believe in myself.</string>
+    <string name="affirmation3">Each day is a new opportunity.</string>
+    <string name="affirmation4">I am capable of amazing things.</string>
+    <string name="affirmation5">Peace begins with a smile.</string>
+    <string name="affirmation6">Focus on the good.</string>
+</resources>
