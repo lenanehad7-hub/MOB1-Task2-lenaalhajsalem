@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="128dp"
+    android:height="128dp"
+    android:viewportWidth="128"
+    android:viewportHeight="128">
+
+    <!-- Empty Glass Outer -->
+    <path
+        android:fillColor="#4DD0E1"
+        android:pathData="M38,38 L90,38 L80,108 L48,108 Z" />
+
+    <!-- Inner Glass Body -->
+    <path
+        android:fillColor="#26C6DA"
+        android:pathData="M41,42 L87,42 L78,105 L50,105 Z" />
+
+    <!-- Highlight Streak -->
+    <path
+        android:fillColor="#B2EBF2"
+        android:pathData="M78,46 L82,46 L75,100 L72,100 Z" />
+
+    <!-- Glass Rim -->
+    <path
+        android:fillColor="#00ACC1"
+        android:pathData="M36,36 L92,36 L92,40 L36,40 Z" />
+
+</vector>

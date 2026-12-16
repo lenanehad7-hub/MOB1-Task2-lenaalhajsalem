@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="128dp"
+    android:height="128dp"
+    android:viewportWidth="128"
+    android:viewportHeight="128">
+
+    <!-- Glass Outer Body -->
+    <path
+        android:fillColor="#4FC3F7"
+        android:pathData="M38,38 L90,38 L80,108 L48,108 Z" />
+
+    <!-- Lemonade Fill -->
+    <path
+        android:fillColor="#FFEE58"
+        android:pathData="M40,46 L88,46 L80,106 L48,106 Z" />
+
+    <!-- Ice Cube 1 -->
+    <path
+        android:fillColor="#FFFDE7"
+        android:pathData="M48,54 L62,50 L68,64 L54,68 Z" />
+
+    <!-- Ice Cube 2 -->
+    <path
+        android:fillColor="#FFF9C4"
+        android:pathData="M64,68 L78,62 L84,76 L70,82 Z" />
+
+    <!-- Ice Cube 3 -->
+    <path
+        android:fillColor="#FFFDE7"
+        android:pathData="M52,76 L66,72 L72,86 L58,90 Z" />
+
+    <!-- Glass Rim Highlight -->
+    <path
+        android:fillColor="#29B6F6"
+        android:pathData="M36,36 L92,36 L92,40 L36,40 Z" />
+
+    <!-- Lemon Wheel Garnish Outer -->
+    <path
+        android:fillColor="#FDD835"
+        android:pathData="M84,36 A18,18 0 1,1 84,36.1 Z" />
+
+    <!-- Lemon Wheel Pith -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M84,36 A15,15 0 1,1 84,36.1 Z" />
+
+    <!-- Garnish Segments -->
+    <path
+        android:fillColor="#FFF176"
+        android:pathData="M84,36 L72,30 A12,12 0 0,1 80,24 Z" />
+    <path
+        android:fillColor="#FFF176"
+        android:pathData="M84,36 L80,22 A12,12 0 0,1 92,24 Z" />
+    <path
+        android:fillColor="#FFF176"
+        android:pathData="M84,36 L94,28 A12,12 0 0,1 96,38 Z" />
+    <path
+        android:fillColor="#FFF176"
+        android:pathData="M84,36 L94,42 A12,12 0 0,1 84,48 Z" />
+    <path
+        android:fillColor="#FFF176"
+        android:pathData="M84,36 L74,44 A12,12 0 0,1 72,32 Z" />
+
+</vector>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="128dp"
+    android:height="128dp"
+    android:viewportWidth="128"
+    android:viewportHeight="128">
+
+    <!-- Outer Lemon Peel -->
+    <path
+        android:fillColor="#FBC02D"
+        android:pathData="M32,76 C24,60 30,38 52,32 C74,26 96,38 98,62 C100,80 84,96 62,96 C44,96 36,88 32,76 Z" />
+
+    <!-- Cut Section Base -->
+    <path
+        android:fillColor="#FFF176"
+        android:pathData="M42,70 C36,56 42,42 58,38 C74,34 88,44 90,60 C92,72 80,84 64,84 C50,84 44,78 42,70 Z" />
+
+    <!-- Inner White Pith -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M44,68 C39,56 44,44 58,40 C72,36 84,45 86,59 C88,70 77,81 63,81 C51,81 46,75 44,68 Z" />
+
+    <!-- Lemon Segments -->
+    <path
+        android:fillColor="#FDD835"
+        android:pathData="M62,58 L48,52 C50,47 54,44 60,43 Z" />
+
+    <path
+        android:fillColor="#FDD835"
+        android:pathData="M64,58 L62,43 C68,43 73,46 76,50 Z" />
+
+    <path
+        android:fillColor="#FDD835"
+        android:pathData="M64,60 L78,54 C80,60 78,66 74,70 Z" />
+
+    <path
+        android:fillColor="#FDD835"
+        android:pathData="M62,60 L68,76 C62,77 56,75 52,71 Z" />
+
+    <path
+        android:fillColor="#FDD835"
+        android:pathData="M62,59 L46,65 C45,60 46,55 49,51 Z" />
+
+</vector>
