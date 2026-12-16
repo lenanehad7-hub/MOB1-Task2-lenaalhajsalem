@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Courses List App</string>
+    <string name="daydream_title">Daydream</string>
+    <string name="course_architecture">Architecture</string>
+    <string name="course_crafts">Crafts</string>
+    <string name="course_business">Business</string>
+    <string name="course_culinary">Culinary</string>
+    <string name="course_design">Design</string>
+    <string name="course_ecology">Ecology</string>
+    <string name="course_engineering">Engineering</string>
+    <string name="course_fashion">Fashion</string>
+    <string name="course_film">Film</string>
+    <string name="course_gaming">Gaming</string>
+    <string name="course_geology">Geology</string>
+    <string name="course_history">History</string>
+    <string name="course_journalism">Journalism</string>
+    <string name="course_law">Law</string>
+    <string name="course_lifestyle">Lifestyle</string>
+    <string name="course_music">Music</string>
+    <string name="course_painting">Painting</string>
+    <string name="course_photography">Photography</string>
+    <string name="course_physics">Physics</string>
+    <string name="course_tech">Tech</string>
+</resources>
